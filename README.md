@@ -107,12 +107,13 @@
 ###
 
 ###
-
+<!--
 <div align="center">
 
 ### Top Languages
 
 <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=SpilledMilkFactory&layout=compact" alt="Top Languages" />
+-->
 
 <!--
 <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=SpilledMilkFactory&layout=compact&langs_count=16&theme=dracula" alt="Top Languages" />
