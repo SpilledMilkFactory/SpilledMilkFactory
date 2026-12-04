@@ -165,7 +165,7 @@ Languages, frameworks, platforms, and development tools used across my public an
       <sub>KDE</sub>
     </td>
     <td align="center" valign="top" width="89">
-      <img src="assets/kirigami.png" height="40" alt="Kirigami" title="Kirigami" />
+      <img width="128" height="128" alt="kirigami" src="https://github.com/user-attachments/assets/c8cfafe7-ce0e-4023-93fa-704132feda6f" />
       <br />
       <sub>Kirigami</sub>
     </td>
