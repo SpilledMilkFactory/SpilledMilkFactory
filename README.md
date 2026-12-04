@@ -154,47 +154,47 @@ Languages, frameworks, platforms, and development tools used across my public an
     <th colspan="9" align="left">Desktop development, computer vision &amp; scientific computing</th>
   </tr>
   <tr>
-    <td align="center" valign="top" width="89">
+    <td align="center" valign="bottom" width="89">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/qt/qt-original.svg" height="40" alt="Qt" title="Qt" />
       <br />
       <sub>Qt</sub>
     </td>
-    <td align="center" valign="top" width="89">
+    <td align="center" valign="bottom" width="89">
       <img src="https://cdn.simpleicons.org/kde/1D99F3" height="40" alt="KDE" title="KDE" />
       <br />
       <sub>KDE</sub>
     </td>
-    <td align="center" valign="top" width="89">
-      <img width="128" height="128" alt="kirigami" src="https://github.com/user-attachments/assets/c8cfafe7-ce0e-4023-93fa-704132feda6f" />
+    <td align="center" valign="bottom" width="89">
+      <img width="40" height="40" alt="Kirigami" title="Kirigami" src="https://github.com/user-attachments/assets/c8cfafe7-ce0e-4023-93fa-704132feda6f" />
       <br />
       <sub>Kirigami</sub>
     </td>
-    <td align="center" valign="top" width="89">
+    <td align="center" valign="bottom" width="89">
       <img src="https://upload.wikimedia.org/wikipedia/commons/3/30/JavaFX_text_logo.png" height="40" alt="JavaFX" title="JavaFX" />
       <br />
       <sub>JavaFX</sub>
     </td>
-    <td align="center" valign="top" width="89">
+    <td align="center" valign="bottom" width="89">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="40" alt="OpenCV" title="OpenCV" />
       <br />
       <sub>OpenCV</sub>
     </td>
-    <td align="center" valign="top" width="89">
+    <td align="center" valign="bottom" width="89">
       <img src="https://cdn.simpleicons.org/onnx/005CED" height="40" alt="ONNX" title="ONNX" />
       <br />
       <sub>ONNX</sub>
     </td>
-    <td align="center" valign="top" width="89">
+    <td align="center" valign="bottom" width="89">
       <img src="https://cdn.simpleicons.org/ffmpeg/007808" height="40" alt="FFmpeg" title="FFmpeg" />
       <br />
       <sub>FFmpeg</sub>
     </td>
-    <td align="center" valign="top" width="89">
+    <td align="center" valign="bottom" width="89">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="40" alt="NumPy" title="NumPy" />
       <br />
       <sub>NumPy</sub>
     </td>
-    <td align="center" valign="top" width="89">
+    <td align="center" valign="bottom" width="89">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="40" alt="Jupyter" title="Jupyter" />
       <br />
       <sub>Jupyter</sub>
