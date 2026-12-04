@@ -334,7 +334,8 @@ Languages, frameworks, platforms, and development tools used across my public an
     </td>
   </tr>
   <tr>
-    <th colspan="6" align="left">Containers, virtualization &amp; hardware</th>
+    <th colspan="4" align="left">Containers, virtualization &amp; hardware</th>
+    <th colspan="2" align="left">JVM build tools</th>
   </tr>
   <tr>
     <td align="center" valign="top" width="80">
@@ -357,7 +358,19 @@ Languages, frameworks, platforms, and development tools used across my public an
       <br />
       <sub>Raspberry Pi</sub>
     </td>
-    <td colspan="2">&nbsp;</td>
+    <td align="center" valign="top" width="80">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg" height="40" alt="Maven" title="Apache Maven" />
+      <br />
+      <sub>Maven</sub>
+    </td>
+    <td align="center" valign="top" width="80">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gradle&amp;theme=dark" />
+        <img src="https://skillicons.dev/icons?i=gradle&amp;theme=light" height="40" alt="Gradle" title="Gradle" />
+      </picture>
+      <br />
+      <sub>Gradle</sub>
+    </td>
   </tr>
   <tr>
     <td colspan="6" align="left"><sub>systemd · Native Linux and Windows distribution</sub></td>
