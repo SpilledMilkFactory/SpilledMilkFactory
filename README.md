@@ -23,9 +23,9 @@ I am building an independent cybersecurity business with the goal of providing p
 
 <div align="center">
 
-  [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=SpilledMilkFactory&show_icons=true&theme=vue-dark)](https://github-stats-extended.vercel.app/api?username=SpilledMilkFactory&show_icons=true&theme=vue-dark)
+  [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=SpilledMilkFactory&show_icons=true&theme=transparent)](https://github-stats-extended.vercel.app/api?username=SpilledMilkFactory&show_icons=true&theme=transparent)
   <img width="12" />
-  [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=SpilledMilkFactory&layout=compact&langs_count=8&theme=vue-dark)](https://github-stats-extended.vercel.app/api/top-langs?username=SpilledMilkFactory&layout=compact&langs_count=8&theme=vue-dark)
+  [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=SpilledMilkFactory&layout=compact&langs_count=8&theme=transparent)](https://github-stats-extended.vercel.app/api/top-langs?username=SpilledMilkFactory&layout=compact&langs_count=8&theme=transparent)
 
 </div>
 
