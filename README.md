@@ -8,13 +8,18 @@
   Modern C++ &nbsp;|&nbsp; Linux &nbsp;|&nbsp; Security-first software &nbsp;|&nbsp; Open source
 </p>
 
-## About me
+<h2 align="center">
+  About me
+</h2>
 
 I am a software engineer with a background in computer science, cybersecurity, and game engine development. My work focuses on secure, privacy-conscious software, modern C++, Linux systems, and cross-platform native applications.
 
 I am building an independent cybersecurity business with the goal of providing practical security services to local small businesses and home users. My current focus is developing a suite of freely available, open-source tools that support that goal, with an emphasis on reliability, accessibility, and maintainability. My public projects also span computer vision, scientific computing, and desktop application development.
 
-## GitHub statistics
+<h2 align="center">
+  GitHub statistics
+</h2>
+
 
 <div align="center">
 
@@ -24,7 +29,9 @@ I am building an independent cybersecurity business with the goal of providing p
 
 </div>
 
-## Tech Stack & Tools
+<h2 align="center">
+  Tech Stack & Tools
+</h2>
 
 Languages, frameworks, platforms, and development tools used across my public and private projects and broader technical interests.
 
