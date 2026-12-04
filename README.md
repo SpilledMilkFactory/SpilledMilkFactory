@@ -14,27 +14,17 @@ I am a software engineer with a background in computer science, cybersecurity, a
 
 I am building an independent cybersecurity business with the goal of providing practical security services to local small businesses and home users. My current focus is developing a suite of freely available, open-source tools that support that goal, with an emphasis on reliability, accessibility, and maintainability. My public projects also span computer vision, scientific computing, and desktop application development.
 
-## Education
+## GitHub statistics
 
-- **Master's degree in Software Engineering**
-- **Bachelor's degree in Computer Science**: Concentration in Computer Game Design
-- **Associate's degree in Computer Science**
-- **Associate's degree in Cybersecurity**
+<div align="center">
 
-## Professional background
+  [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=SpilledMilkFactory&show_icons=true&theme=shadow_green)](https://github-stats-extended.vercel.app/api?username=SpilledMilkFactory&show_icons=true&theme=shadow_green)
+  <img width="12" />
+  [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=SpilledMilkFactory&layout=compact&langs_count=8&theme=shadow_green)](https://github-stats-extended.vercel.app/api/top-langs?username=SpilledMilkFactory&layout=compact&langs_count=8&theme=shadow_green)
 
-My professional experience includes quality assurance in AAA game development and independent contract work supporting indie game studios in the development of their own in-house game engines. Alongside my public projects, my private development portfolio includes custom game and physics engines as well as graphics programming with OpenGL, Vulkan, and WebGPU.
+</div>
 
-I also previously tutored computer science and cybersecurity at a community college. That experience continues to inform my approach to communicating technical concepts clearly and making technology approachable for people with different levels of technical experience.
-
-## Engineering approach
-
-- **Security and privacy by design:** least privilege, explicit authorization, threat modeling, local-first processing, and responsible vulnerability disclosure.
-- **Maintainable native software:** modular architecture, separation of core logic from user interfaces, and modern C++ practices.
-- **Verification and release engineering:** automated regression tests, sanitizers, static analysis, CI/CD, dependency auditing, and cross-platform packaging.
-- **Open-source stewardship:** clear documentation, transparent development milestones, licensing awareness, and reproducible build instructions.
-
-## Technologies & tools
+## Tech Stack & Tools
 
 Languages, frameworks, platforms, and development tools used across my public and private projects and broader technical interests.
 
@@ -374,12 +364,3 @@ Languages, frameworks, platforms, and development tools used across my public an
   </tr>
 </table>
 
-## GitHub statistics
-
-<div align="center">
-
-  [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=SpilledMilkFactory&show_icons=true&theme=shadow_green)](https://github-stats-extended.vercel.app/api?username=SpilledMilkFactory&show_icons=true&theme=shadow_green)
-  <img width="12" />
-  [![Top Languages](https://github-stats-extended.vercel.app/api/top-langs?username=SpilledMilkFactory&layout=compact&langs_count=8&theme=shadow_green)](https://github-stats-extended.vercel.app/api/top-langs?username=SpilledMilkFactory&layout=compact&langs_count=8&theme=shadow_green)
-
-</div>
