@@ -95,8 +95,8 @@ Languages, frameworks, platforms, and development tools used across my public an
 
 <table>
   <tr>
-    <th colspan="6" align="left">Security, networking &amp; web infrastructure</th>
-    <th colspan="4" align="left">Databases &amp; storage</th>
+    <th colspan="7" align="left">Security, networking &amp; web infrastructure</th>
+    <th colspan="3" align="left">Databases &amp; storage</th>
   </tr>
   <tr>
     <td align="center" valign="top" width="80">
@@ -105,14 +105,19 @@ Languages, frameworks, platforms, and development tools used across my public an
       <sub>OpenSSL</sub>
     </td>
     <td align="center" valign="top" width="80">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ssh/ssh-original.svg" height="40" alt="SSH" title="SSH" />
-      <br />
-      <sub>SSH</sub>
-    </td>
-    <td align="center" valign="top" width="80">
       <img src="https://cdn.simpleicons.org/openvpn/EA7E20" height="40" alt="OpenVPN" title="OpenVPN" />
       <br />
       <sub>OpenVPN</sub>
+    </td>
+    <td align="center" valign="top" width="80">
+      <img src="https://avatars.githubusercontent.com/u/103786262?s=200&amp;v=4" height="40" alt="OCSF" title="OCSF" />
+      <br />
+      <sub>OCSF</sub>
+    </td>
+    <td align="center" valign="top" width="80">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ssh/ssh-original.svg" height="40" alt="SSH" title="SSH" />
+      <br />
+      <sub>SSH</sub>
     </td>
     <td align="center" valign="top" width="80">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apache/apache-original.svg" height="40" alt="Apache HTTP Server" title="Apache HTTP Server" />
@@ -144,15 +149,10 @@ Languages, frameworks, platforms, and development tools used across my public an
       <br />
       <sub>MySQL</sub>
     </td>
-    <td align="center" valign="top" width="80">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" height="40" alt="Oracle" title="Oracle" />
-      <br />
-      <sub>Oracle</sub>
-    </td>
   </tr>
   <tr>
-    <td colspan="6" align="left" valign="top"><sub>TLS · Network diagnostics · nftables · iproute2</sub></td>
-    <td colspan="4" align="left" valign="top">&nbsp;</td>
+    <td colspan="7" align="left" valign="top"><sub>TLS · Network diagnostics · nftables · iproute2</sub></td>
+    <td colspan="3" align="left" valign="top">&nbsp;</td>
   </tr>
 </table>
 
