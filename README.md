@@ -310,9 +310,9 @@ Languages, frameworks, platforms, and development tools used across my public an
       <sub>Git</sub>
     </td>
     <td align="center" valign="top" width="89">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tortoisegit/tortoisegit-original.svg" height="40" alt="TortoiseGit" title="TortoiseGit" />
+      <img src="https://cdn.jsdelivr.net/gh/chocolatey-community/chocolatey-packages@81c6df0de9bb542ecc516c813101d10525c74e51/icons/tortoisesvn.png" height="40" alt="TortoiseSVN" title="TortoiseSVN" />
       <br />
-      <sub>TortoiseGit</sub>
+      <sub>TortoiseSVN</sub>
     </td>
     <td align="center" valign="top" width="89">
       <picture>
